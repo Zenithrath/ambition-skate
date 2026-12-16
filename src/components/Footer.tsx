@@ -13,14 +13,18 @@ export function Footer() {
     <footer className="pb-12 pt-4">
       <div className="mx-auto max-w-[1160px] px-4 sm:px-6">
         <div className="grid grid-cols-1 border border-[#262626] bg-[#141414] md:grid-cols-[200px_1fr_270px]">
-          {/* Left Cell: Brand Wordmark */}
-          <div className="flex flex-col justify-center border-b border-[#262626] px-6 py-6 md:border-b-0 md:border-r">
-            <span className="text-lg font-semibold tracking-tight text-[#f3f3ef]">
-              {STORE_INFO.brandName}
-            </span>
-            <span className="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[#7c7c77]">
-              Sk8 Shop · BPN
-            </span>
+          {/* Left Cell: Brand Monogram & Wordmark */}
+          <div className="flex items-center justify-center border-b border-[#262626] px-6 py-5 md:border-b-0 md:border-r">
+            <a href="#top" className="group flex flex-col items-center">
+              <img
+                src="/images/ambition-logo.png"
+                alt={STORE_INFO.fullName}
+                className="h-14 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+              />
+              <span className="mt-1.5 font-mono text-[9.5px] uppercase tracking-[0.22em] text-[#7c7c77]">
+                Sk8 Shop · BPN
+              </span>
+            </a>
           </div>
 
           {/* Center Column: Links Top + Socials Bottom */}

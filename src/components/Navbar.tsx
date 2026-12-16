@@ -32,13 +32,20 @@ export function Navbar({
           {/* Brand Cell */}
           <a
             href="#top"
-            className="flex flex-col justify-center border-r border-[#262626] px-4 py-3 transition-colors hover:bg-[#1a1a1a] sm:px-8"
+            className="flex items-center gap-3 border-r border-[#262626] px-4 py-3 transition-colors hover:bg-[#1a1a1a] sm:px-6"
           >
-            <span className="text-lg font-semibold tracking-tight text-[#f3f3ef] sm:text-xl">
-              Ambition
-            </span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#8f8f8a]">
-              Sk8 · Balikpapan
+            <img
+              src="/images/ambition-mark.png"
+              alt="Ambition Skate monogram"
+              className="size-8 shrink-0 object-contain sm:size-9"
+            />
+            <span className="flex flex-col justify-center leading-tight">
+              <span className="text-base font-bold tracking-[0.06em] text-[#f3f3ef] uppercase sm:text-lg">
+                Ambition
+              </span>
+              <span className="font-mono text-[9.5px] uppercase tracking-[0.22em] text-[#8f8f8a]">
+                Sk8 · Balikpapan
+              </span>
             </span>
           </a>
 
